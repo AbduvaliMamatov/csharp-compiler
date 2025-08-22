@@ -1,0 +1,9 @@
+@Host = http://localhost:5113
+
+POST http://localhost:5113/api/CodeExecution/run
+Content-Type: application/json
+
+{
+  "code": "1 + 2"
+}
+###
